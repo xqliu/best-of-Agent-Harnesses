@@ -417,7 +417,7 @@ PROJECTS: dict[str, list[Project]] = {
                 "Drag-and-drop LangChain UI; deploy flows without code. The low-code sibling to Langflow, with a different component and hosting story.",
                 "complex (low-code, drag-drop — product suite)", oss="⚠️ Apache+CLA", labels=["javascript"]),
         Project("browser-use", "browser-use/browser-use",
-                "Python web-agent **harness**: natural-language goals become browser actions, driven directly over the Chrome DevTools Protocol (it dropped Playwright in August 2025). The biggest community in the browser-agent category.",
+                "Python web-agent **harness**: natural-language goals become browser actions, driven directly over the Chrome DevTools Protocol (it dropped Playwright in August 2025). The biggest community in the browser-agent category. Sibling projects: [Browser Harness](https://github.com/browser-use/browser-harness) (MIT) lets coding agents such as Claude Code or Codex drive your own logged-in Chrome over CDP, and [Browser Use Cloud](https://browser-use.com) runs hosted stealth browsers at $0.06 per browser-hour. [Docs](https://docs.browser-use.com).",
                 "slightly complex (LLM + browser, CDP)", labels=["python"]),
         Project("Stagehand", "browserbase/stagehand",
                 "Browserbase's SDK for browser agents: natural-language actions (act, extract, observe) and deterministic Playwright code mix in one script, so agent flexibility and repeatable automation live in the same **harness**.",
